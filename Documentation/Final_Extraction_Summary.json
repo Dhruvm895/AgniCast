@@ -1,0 +1,27 @@
+{
+  "requested": 1000,
+  "stored": 1000,
+  "failed": 0,
+  "negative_observation_coverage_verified": false,
+  "elapsed_minutes": 235.37,
+  "positive_events": 298,
+  "positive_pixels": 936,
+  "negative_pixels": 2448302,
+  "splits": {
+    "test": {
+      "events": 179,
+      "positive_events": 49,
+      "positive_pixels": 189
+    },
+    "train": {
+      "events": 727,
+      "positive_events": 223,
+      "positive_pixels": 691
+    },
+    "validation": {
+      "events": 94,
+      "positive_events": 26,
+      "positive_pixels": 56
+    }
+  }
+}

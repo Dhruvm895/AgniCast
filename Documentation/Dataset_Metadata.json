@@ -1,0 +1,52 @@
+{
+  "dataset_name": "AgniCast Final VIIRS",
+  "region": "India",
+  "start_year": 2015,
+  "end_year": 2025,
+  "patch_size": 64,
+  "spatial_resolution_m": 1000,
+  "input_days": 3,
+  "prediction_horizon_hours": 24,
+  "nodata": -9999.0,
+  "crs_code": "EPSG:3857",
+  "dynamic_features": [
+    "active_fire_mask",
+    "fire_radiative_power",
+    "temperature_c",
+    "maximum_temperature_c",
+    "wind_u",
+    "wind_v",
+    "wind_speed",
+    "relative_humidity",
+    "vapour_pressure_deficit",
+    "precipitation_mm",
+    "precipitation_7day_mm",
+    "soil_moisture",
+    "NDVI",
+    "NDMI",
+    "NBR"
+  ],
+  "static_features": [
+    "elevation",
+    "slope",
+    "aspect_sin",
+    "aspect_cos",
+    "landcover"
+  ],
+  "target_features": [
+    "newly_detected_active_fire",
+    "target_valid",
+    "next_day_event_fire",
+    "historical_fire_footprint"
+  ],
+  "original_target_features": [
+    "newly_burned",
+    "target_valid",
+    "burn_uncertainty",
+    "previously_burned"
+  ],
+  "negative_observation_coverage_verified": false,
+  "label_status": "observed_detection_proxy",
+  "target_description": "New selected-event detections outside three-day footprint; negative means recorded non-detection, not confirmed absence",
+  "sampling": "Retrospective event screening; one first three-day window per event; reused pilot MODIS-screened samples flagged"
+}
