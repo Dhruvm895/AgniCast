@@ -1,0 +1,45 @@
+# Raw and processed datasets
+Raw_Data/
+Processed_Data/
+Model_Dataset/
+
+# Large data files
+*.h5
+*.hdf5
+*.tif
+*.tiff
+*.parquet
+*.zip
+
+# Trained model files
+*.pt
+*.pth
+*.joblib
+*.pkl
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Credentials and secrets
+.env
+credentials.json
+service_account.json
+*.pem
+*.key
+
+# Checkpoints and logs
+agnicast_checkpoint*.json
+*.log
+
+# IDE and system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
